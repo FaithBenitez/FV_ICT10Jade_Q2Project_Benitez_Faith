@@ -56,9 +56,46 @@
             color: rgb(19, 56, 82);
             font-weight: bold;
         }
+
+       .navbar {
+            background-color: rgb(19, 56, 82);
+        }
+        .nav-link {
+            color: white;
+            border-radius: 8px;
+            font-size: 20px;
+        }
+        .nav-link:hover {
+            background-color: rgb(43, 92, 126);
+            color: rgb(212, 194, 160);
+        }
     </style>
 </head>
 <body>
+  <nav class="navbar navbar-expand-lg fixed-top" >
+    <div class="container-fluid">
+        
+
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Meet the Creator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page1.html">10 Jade Members</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page2.html">Element Checker</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page3.html">Science Club Members</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
     <div class="checkerform">
         <h1>Non-Metal Elements</h1>
         <p>Enter a non-metal element's symbol to learn more about it</p>
@@ -71,7 +108,7 @@
     </div>
 
 
-    <script type="py" src="main.py"></script>
+    <script type="py" src="page2.py"></script>
 </body>
 </html>
 
